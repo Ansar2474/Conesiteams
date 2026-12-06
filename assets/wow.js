@@ -41,6 +41,13 @@
     var hh = q('.hero') || q('.page-hero');
     if (!hh) return;
     var isHome = hh.classList.contains('hero');
+    var gf = q('.gf', hh), gfVisible = true;
+    function updateGF() { if (gf) gf.classList.toggle('is-paused', d.hidden || !gfVisible); }
+    if (gf && 'IntersectionObserver' in window) {
+      gfVisible = false;
+      new IntersectionObserver(function (e) { gfVisible = e[0].isIntersecting; updateGF(); }, { threshold: 0 }).observe(gf);
+    }
+    if (gf) { d.addEventListener('visibilitychange', updateGF); updateGF(); }
     var au = d.createElement('div'); au.className = 'hero-aurora'; au.setAttribute('aria-hidden', 'true');
     au.innerHTML = '<i></i><i></i><i></i>';
     hh.insertBefore(au, hh.firstChild);
@@ -93,22 +100,12 @@
     if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { vis = e[0].isIntersecting; if (vis) start(); }, { threshold: 0 }).observe(hh);
     d.addEventListener('visibilitychange', function () { if (!d.hidden) start(); });
 
-    /* pointer: network reacts and the dashboard tilts in 3D */
-    var gf = q('.gf'), pending = false, px = 0, py = 0;
+    /* pointer: the background network reacts to the pointer */
     if (fine && !reduce) {
       hh.addEventListener('pointermove', function (e) {
         var r = hh.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top;
-        px = (e.clientX / window.innerWidth - .5) * 2; py = (e.clientY / window.innerHeight - .5) * 2;
-        if (gf && !pending) { pending = true; requestAnimationFrame(function () { pending = false; gf.style.setProperty('--tx', px.toFixed(3)); gf.style.setProperty('--ty', py.toFixed(3)); }); }
       }, { passive: true });
-      hh.addEventListener('pointerleave', function () { mx = my = -999; if (gf) { gf.style.setProperty('--tx', 0); gf.style.setProperty('--ty', 0); } });
-    }
-
-    /* floating chat bubble, clearly part of the visual concept */
-    if (gf && !q('.gf-bub', gf)) {
-      var b = d.createElement('div'); b.className = 'gf-bub'; b.setAttribute('aria-hidden', 'true');
-      b.innerHTML = '<span class="wa"><svg viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.500 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg></span><span class="t"><span class="dots"><i></i><i></i><i></i></span><span class="msg">Hi, what are your prices?</span></span>';
-      gf.appendChild(b);
+      hh.addEventListener('pointerleave', function () { mx = my = -999; });
     }
   }
 

@@ -63,39 +63,6 @@ html.wow-on [data-wow="zoom"].wow-in{scale:1}
 @keyframes wowa2{to{transform:translate3d(-12vmax,10vmax,0) scale(1.1)}}
 @keyframes wowa3{to{transform:translate3d(-14vmax,-6vmax,0) scale(1.2)}}
 
-/* dashboard follows the pointer in 3D, layers move at different depths */
-.stage-wrap{perspective:1200px}
-.gf{transform-style:preserve-3d;transform:rotateY(calc(var(--tx,0)*10deg)) rotateX(calc(var(--ty,0)*-8deg));transition:transform .18s ease-out}
-.gf-card{translate:calc(var(--tx,0)*-10px) calc(var(--ty,0)*-8px);transform:translateZ(30px)}
-.gf-chip.c1{translate:calc(var(--tx,0)*26px) calc(var(--ty,0)*20px)}
-.gf-chip.c2{translate:calc(var(--tx,0)*-30px) calc(var(--ty,0)*22px)}
-.gf-chip.c3{translate:calc(var(--tx,0)*22px) calc(var(--ty,0)*-24px)}
-.gf-toast{translate:calc(var(--tx,0)*-28px) calc(var(--ty,0)*-18px)}
-.gf-glow{translate:calc(var(--tx,0)*18px) calc(var(--ty,0)*14px)}
-.gf-card{overflow:hidden}
-.gf-card::after{content:"";position:absolute;inset:-40% -60%;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.16) 50%,transparent 58%);transform:translateX(-60%);animation:wowsheen 6.5s 1.2s ease-in-out infinite}
-@keyframes wowsheen{0%,55%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
-
-/* floating chat bubble (visual concept) */
-.gf-bub{position:absolute;left:-3%;top:50%;display:flex;align-items:center;gap:calc(var(--u)*9);max-width:52%;padding:calc(var(--u)*10) calc(var(--u)*15) calc(var(--u)*10) calc(var(--u)*10);border-radius:calc(var(--u)*18) calc(var(--u)*18) calc(var(--u)*18) calc(var(--u)*4);background:rgba(255,255,255,.96);color:#0A1A4A;box-shadow:0 22px 40px -18px rgba(0,8,50,.8);font:600 max(9px,calc(var(--u)*12))/1.25 var(--font-body);animation:wowbob 7s ease-in-out infinite alternate;translate:calc(var(--tx,0)*30px) calc(var(--ty,0)*-12px);transform:translateZ(60px)}
-.gf-bub .wa{flex:none;width:calc(var(--u)*24);height:calc(var(--u)*24);border-radius:50%;background:#25D366;display:grid;place-items:center}
-.gf-bub .wa svg{width:62%;height:62%;fill:#fff}
-.gf-bub .t{position:relative;display:block;min-width:calc(var(--u)*130)}
-.gf-bub .dots{position:absolute;left:0;top:50%;translate:0 -50%;display:flex;gap:calc(var(--u)*4);animation:wowdots 8s infinite}
-.gf-bub .dots i{width:calc(var(--u)*6);height:calc(var(--u)*6);border-radius:50%;background:#8AA0D6;animation:wowdot 1s infinite}
-.gf-bub .dots i:nth-child(2){animation-delay:.15s}.gf-bub .dots i:nth-child(3){animation-delay:.3s}
-.gf-bub .msg{display:block;animation:wowmsg 8s infinite}
-@keyframes wowdot{50%{transform:translateY(calc(var(--u)*-4));opacity:.5}}
-@keyframes wowdots{0%,2%{opacity:0}6%,26%{opacity:1}30%,100%{opacity:0}}
-@keyframes wowmsg{0%,28%{opacity:0;translate:0 6px}36%,92%{opacity:1;translate:0 0}100%{opacity:0}}
-@keyframes wowbob{from{transform:translateZ(60px) translateY(calc(var(--u)*-7))}to{transform:translateZ(60px) translateY(calc(var(--u)*7))}}
-
-/* phones and touch: no pointer, so the scene sways gently instead */
-@media (hover:none){
-  .gf{animation:wowsway 10s ease-in-out infinite alternate}
-  @keyframes wowsway{from{transform:rotateY(-5deg) rotateX(3deg)}to{transform:rotateY(5deg) rotateX(-3deg)}}
-}
-
 /* buttons: a quiet glow pulse on the main call to action */
 .btn-hero{animation:wowpulse 3.4s 2s ease-in-out infinite}
 @keyframes wowpulse{0%,100%{box-shadow:0 14px 32px -14px rgba(0,8,50,.75),0 0 0 0 rgba(255,217,120,.0)}50%{box-shadow:0 14px 32px -14px rgba(0,8,50,.75),0 0 0 9px rgba(255,217,120,.18)}}
@@ -113,7 +80,6 @@ html.wow-on [data-wow="zoom"].wow-in{scale:1}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   html.wow-on [data-wow]{opacity:1;translate:none;filter:none;scale:none}
-  .gf{transform:none}
 }
 
 /* industry banners: full image (no bad crop), real text and channel icons on top */
