@@ -1,0 +1,174 @@
+{
+  "slug": "google-ads-quality-score-simple-guide",
+  "title": "Google Ads Quality Score: A Simple Guide for Small Businesses",
+  "desc": "Quality Score is a 1 to 10 rating Google shows for each keyword. Learn what it means, what it does not mean, where to find it and how to improve it without guessing.",
+  "kw": "Google Ads Quality Score",
+  "mins": 7,
+  "service": "google-ads-management",
+  "extra_service": "conversion-tracking",
+  "answer": "Quality Score is a 1 to 10 rating that Google shows for each keyword in your account. It is a diagnostic, not a goal in itself. The three parts behind it (expected click rate, ad relevance and landing page experience) show where your ads or page may be weaker than other advertisers'. Fix those parts and your ads can cost less per click.",
+  "body": [
+    [
+      "h2",
+      "What Quality Score is"
+    ],
+    [
+      "p",
+      "Quality Score is a number from 1 to 10 that Google Ads shows next to each of your keywords. Google calls it a diagnostic tool. It gives you a rough idea of how your ad and landing page compare with other advertisers who show for the same search."
+    ],
+    [
+      "p",
+      "A higher number means your ad and page look more relevant and useful to the person searching. A low number is a hint to look closer, not a penalty or a verdict."
+    ],
+    [
+      "h2",
+      "The three parts behind the number"
+    ],
+    [
+      "p",
+      "Google rates three things. Each one is shown as Above average, Average or Below average, compared with other advertisers for the same search over the last 90 days."
+    ],
+    [
+      "ul",
+      [
+        "Expected click-through rate: how likely your ad is to be clicked when it shows.",
+        "Ad relevance: how closely your ad matches what the person was looking for.",
+        "Landing page experience: how useful and relevant your page is for people who click."
+      ]
+    ],
+    [
+      "p",
+      "If one of the three says Below average, that is where to start. You do not need to guess."
+    ],
+    [
+      "h2",
+      "Why it matters for your budget"
+    ],
+    [
+      "p",
+      "Google decides which ads show and in what order using Ad Rank. Your bid is one part of it. The quality of your ad and landing page is another. Google says higher quality ads can often lead to lower cost per click, and quality also helps decide whether your ad is eligible to show at all."
+    ],
+    [
+      "p",
+      "So two businesses can bid the same amount and pay different prices. The one with a clearer ad and a better page often has the advantage."
+    ],
+    [
+      "p",
+      "One detail worth knowing: Google states that Quality Score itself is not an input in the auction. It is a summary. The real-time quality checks behind it are what count. In practice the advice is the same: improve the three parts."
+    ],
+    [
+      "h2",
+      "Where to find it in your account"
+    ],
+    [
+      "ol",
+      [
+        "Open your Google Ads account and go to Campaigns, then Keywords.",
+        "Click the columns icon and open the Quality score section.",
+        "Add Quality Score, Landing Page Exp., Exp. CTR and Ad Relevance.",
+        "Sort by Quality Score to see the weakest keywords first."
+      ]
+    ],
+    [
+      "p",
+      "The columns are hidden by default, which is why many owners never see them."
+    ],
+    [
+      "h2",
+      "How to improve each part"
+    ],
+    [
+      "p",
+      "Expected click-through rate: write ads that say what you actually offer and where. For example, an AC repair company in Lahore should say \"AC repair in Lahore\" and a clear next step, not a general slogan. Remove keywords that attract the wrong searches by adding [negative keywords](/blog/negative-keywords-in-google-ads-simple-guide/)."
+    ],
+    [
+      "p",
+      "Ad relevance: keep each ad group small and focused. One group for \"AC repair\", another for \"AC installation\". Then write ads that use the same words people search with."
+    ],
+    [
+      "p",
+      "Landing page experience: send people to a page that matches the ad. If the ad says \"free quote\", the page should show how to get one in one tap, with a WhatsApp or call button. Make sure the page loads quickly on a phone. Our [website checklist before running ads](/blog/website-checklist-before-running-ads/) covers the basics."
+    ],
+    [
+      "h2",
+      "What not to do"
+    ],
+    [
+      "ul",
+      [
+        "Do not chase a 10 on every keyword. Google says Quality Score is not a key performance indicator. Calls, forms and sales are.",
+        "Do not judge a new keyword by its score on day one. Wait until it has enough searches to give a useful rating.",
+        "Do not average scores across the account and treat the result as a goal. Look at the keywords that get most of your spend.",
+        "Do not change everything at once. Change one thing, then check again."
+      ]
+    ],
+    [
+      "p",
+      "If your ads get clicks but no enquiries, a low score is only one possible cause. Read [why Google Ads get clicks but no enquiries](/blog/why-google-ads-get-clicks-but-no-enquiries/) and check your tracking too."
+    ],
+    [
+      "h2",
+      "A simple monthly routine"
+    ],
+    [
+      "ol",
+      [
+        "Add the four Quality Score columns to your Keywords view.",
+        "Filter for keywords that have spent money in the last 30 days.",
+        "For each one rated Below average, note which of the three parts is weak.",
+        "Fix the weakest part first: the ad text, the ad group, or the landing page.",
+        "Check again in a few weeks and keep a short note of what you changed."
+      ]
+    ],
+    [
+      "p",
+      "This is one of the checks in our [Google Ads audit](/services/google-ads-audit/). If you would like a second pair of eyes on your account, tell us about your business and we will suggest a sensible first step."
+    ],
+    [
+      "src",
+      [
+        [
+          "About Quality Score (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/6167118"
+        ],
+        [
+          "About Ad Rank (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/1722122"
+        ]
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "What is a good Quality Score in Google Ads?",
+      "Google does not set a target score. Aim to fix any part rated Below average on the keywords that take most of your spend. Judge your ads by enquiries and cost per enquiry, and use the score only to find weak spots."
+    ],
+    [
+      "Does Quality Score affect how much I pay?",
+      "Indirectly, yes. Google says higher quality ads can often lead to lower cost per click. The score is a summary, and the quality checks behind it feed into Ad Rank."
+    ],
+    [
+      "Why can't I see Quality Score in my account?",
+      "The columns are hidden by default. In Campaigns, then Keywords, click the columns icon and add Quality Score from the Quality score section."
+    ],
+    [
+      "Why does my new keyword show a dash instead of a score?",
+      "A dash usually means Google does not have enough data yet. Give the keyword more searches before you judge it."
+    ],
+    [
+      "How long does it take to improve Quality Score?",
+      "There is no fixed time. Improve the weakest of the three parts, let the keyword collect more searches, and review again after a few weeks."
+    ]
+  ],
+  "related": [
+    "negative-keywords-in-google-ads-simple-guide",
+    "google-ads-account-audit-checklist",
+    "why-google-ads-get-clicks-but-no-enquiries"
+  ],
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "draft": false,
+  "seo": "Google Ads Quality Score: Simple Guide for Small Businesses",
+  "image": "1460925895917-afdab827c52f",
+  "imageAlt": "Laptop on a glass table showing charts and statistics"
+}

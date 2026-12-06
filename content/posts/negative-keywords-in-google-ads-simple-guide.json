@@ -1,0 +1,184 @@
+{
+  "slug": "negative-keywords-in-google-ads-simple-guide",
+  "title": "Negative Keywords in Google Ads: A Simple Guide to Stop Wasted Clicks",
+  "desc": "Negative keywords tell Google Ads which searches not to show your ad for. Learn where to find them, how the three match types work and a simple weekly routine.",
+  "kw": "negative keywords in Google Ads",
+  "mins": 7,
+  "service": "google-ads-management",
+  "extra_service": "conversion-tracking",
+  "answer": "Negative keywords are words you tell Google Ads not to show your ad for. They stop clicks from people who will never hire you, such as job seekers or students. Find them in the search terms report, add them with the right match type, and check the report every week at first.",
+  "body": [
+    [
+      "h2",
+      "What negative keywords do"
+    ],
+    [
+      "p",
+      "When you add keywords to a campaign, Google can show your ad for many related searches. Not everyone who types those words wants to hire you."
+    ],
+    [
+      "p",
+      "Say you repair air conditioners in Lahore. Someone who searches \"ac repair course\" wants to learn, not to book you. If you do nothing, you may pay for that click. A negative keyword, such as \"course\", tells Google not to show your ad when a search contains that word."
+    ],
+    [
+      "h2",
+      "Where to find the words to block"
+    ],
+    [
+      "p",
+      "The best source is your own search terms report. It lists the real searches that triggered your ads, with clicks and cost. Menu names inside Google Ads change from time to time, so look for \"Search terms\" under the reports section."
+    ],
+    [
+      "p",
+      "Sort the list by cost, then look for searches that spent money and brought no enquiry. These are common groups:"
+    ],
+    [
+      "ul",
+      [
+        "Job seekers: jobs, salary, vacancy, or the Roman Urdu word naukri.",
+        "Learners: course, training, tutorial, how to.",
+        "Free or do-it-yourself: free, DIY, PDF.",
+        "A product or service you do not offer.",
+        "A city or area you do not serve."
+      ]
+    ],
+    [
+      "p",
+      "These are examples only. Your own report is the list that matters. Searches in English, Urdu and Roman Urdu can all appear, so read it slowly."
+    ],
+    [
+      "h2",
+      "The three match types"
+    ],
+    [
+      "p",
+      "Negative keywords have the same three match types as normal keywords, but they behave differently. Here is how each one works, using the negative keyword ac course."
+    ],
+    [
+      "ul",
+      [
+        "Broad match (ac course): your ad will not show if the search contains all the words, in any order. \"course for ac technician\" is blocked. \"ac repair\" is not blocked, because it has only one of the two words.",
+        "Phrase match (\"ac course\"): your ad will not show if the search contains the words in that order, even with extra words around them. \"ac course in lahore\" is blocked. \"course for ac\" is not.",
+        "Exact match ([ac course]): your ad will not show only for that exact search, with no extra words. \"ac course\" is blocked. \"ac course in lahore\" can still show."
+      ]
+    ],
+    [
+      "p",
+      "Phrase match in quotation marks and exact match in square brackets use the same signs as normal keywords."
+    ],
+    [
+      "p",
+      "One more rule matters a lot: negative keywords do not match close variants. If you block \"course\", Google can still show your ad for \"courses\". Add both words if you want both blocked."
+    ],
+    [
+      "h2",
+      "Where to add them"
+    ],
+    [
+      "p",
+      "You can add negative keywords to one campaign or one ad group. Google also offers account-level negative keywords and shared lists, so one list can protect several campaigns. Check which options your account has."
+    ],
+    [
+      "h2",
+      "A simple weekly routine"
+    ],
+    [
+      "ol",
+      [
+        "Open the search terms report for the last 7 to 14 days. If your ads get very few clicks, use 30 days.",
+        "Sort by cost.",
+        "For each search that spent money and brought no enquiry, ask one question: would this person ever hire us?",
+        "If the answer is clearly no, add a negative keyword. If it is maybe, wait for more data.",
+        "Choose the narrowest match type that does the job.",
+        "Write the date, the word and the reason in a simple sheet.",
+        "Next week, check that real enquiries did not drop."
+      ]
+    ],
+    [
+      "h2",
+      "Mistakes to avoid"
+    ],
+    [
+      "ul",
+      [
+        "Blocking a word that also appears in good searches. If you offer a free quote, blocking \"free\" can remove people who search \"free quote\".",
+        "Using broad match for a very common word without thinking about what else it blocks.",
+        "Copying a huge list from the internet. Your business is different from the one that wrote it.",
+        "Blocking so much that almost no traffic is left.",
+        "Forgetting close variants, such as singular and plural forms.",
+        "Never checking the report again after the first time."
+      ]
+    ],
+    [
+      "h2",
+      "How many negative keywords do you need?"
+    ],
+    [
+      "p",
+      "There is no magic number. Start with a few obvious words, such as jobs and course, and add more only from real searches. A small, careful list usually works better than a long one you do not understand."
+    ],
+    [
+      "h2",
+      "When negative keywords are not the problem"
+    ],
+    [
+      "p",
+      "If the searches look right but nobody contacts you, the cause is often elsewhere. Check that calls, forms and WhatsApp clicks are tracked, and that your page makes the next step easy. Our guide on [why Google Ads get clicks but no enquiries](/blog/why-google-ads-get-clicks-but-no-enquiries/) covers this, and [conversion tracking](/blog/conversion-tracking-google-ads-meta-ads/) shows how to measure it."
+    ],
+    [
+      "h2",
+      "Want a second pair of eyes?"
+    ],
+    [
+      "p",
+      "Reading search terms is one of the six areas we review in a [free Google Ads audit](/services/google-ads-audit/). You can also use our [10-point checklist](/blog/google-ads-account-audit-checklist/) on your own account. If you want help running the account, see [Google Ads management](/services/google-ads-management/)."
+    ],
+    [
+      "src",
+      [
+        [
+          "About negative keywords (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/2453972"
+        ],
+        [
+          "Get negative keyword ideas using the search terms report (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/7102466"
+        ],
+        [
+          "About account-level negative keywords (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/11396330"
+        ]
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "What is a negative keyword in Google Ads?",
+      "A negative keyword is a word or phrase that tells Google not to show your ad when a search contains it. It helps you avoid paying for clicks from people who are not your customers."
+    ],
+    [
+      "How often should I check the search terms report?",
+      "Weekly for the first month or two, because new campaigns show many surprising searches. After that, every two weeks or once a month is usually enough. With a small budget, a short weekly check is better than a long one that you skip."
+    ],
+    [
+      "Can negative keywords hurt my campaign?",
+      "Yes. If you block a word that also appears in good searches, you lose enquiries. Add negatives from real search data, use the narrowest match type that works, and check your enquiries after each change."
+    ],
+    [
+      "Should I add negative keywords before I launch?",
+      "A short list of obvious words, such as jobs and course, is fine. Leave the rest until real searches appear in the report, because only then do you know what to block."
+    ]
+  ],
+  "related": [
+    "why-google-ads-get-clicks-but-no-enquiries",
+    "google-ads-account-audit-checklist",
+    "conversion-tracking-google-ads-meta-ads"
+  ],
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "draft": false,
+  "seo": "Negative Keywords in Google Ads: Simple Guide for Small Businesses",
+  "image": "1516382799247-87df95d790b7",
+  "imageAlt": "Laptop showing a Google search for cheap running shoes with a magnifying glass over negative keywords such as free, DIY and PDF",
+  "imageLocal": "negative-keywords"
+}

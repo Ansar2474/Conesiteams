@@ -1,0 +1,155 @@
+{
+  "slug": "google-ads-keyword-match-types-explained",
+  "title": "Google Ads Match Types: Broad, Phrase and Exact Explained Simply",
+  "desc": "Match types control which searches can trigger your ad. Learn how broad, phrase and exact match differ, how to write each one and how a small business can choose.",
+  "kw": "Google Ads match types",
+  "mins": 7,
+  "service": "google-ads-management",
+  "extra_service": "conversion-tracking",
+  "answer": "Match types decide how closely a search must match your keyword before your ad can show. Broad match gives the most reach, phrase match sits in the middle and exact match gives the most control. For a small budget, start tighter with phrase or exact, check the search terms report weekly, and widen only when tracking shows enquiries.",
+  "body": [
+    [
+      "h2",
+      "What a match type does"
+    ],
+    [
+      "p",
+      "When you add a keyword to Google Ads, you also choose a match type. It tells Google how closely a person's search must relate to your keyword before your ad can appear."
+    ],
+    [
+      "p",
+      "Pick too wide and you pay for clicks from people who will never hire you. Pick too tight and you miss searches you wanted. The match type is how you balance the two."
+    ],
+    [
+      "h2",
+      "Broad match: the widest reach"
+    ],
+    [
+      "p",
+      "Broad match is the default. You write the keyword with no symbols. Google says your ad may show on searches that are related to the keyword, even if the search does not contain its direct meaning."
+    ],
+    [
+      "p",
+      "Google's own example: for \"low carb diet plan\", ads may appear for searches like \"carb free foods\". For a local business, \"ac repair\" could pick up searches that are only loosely connected."
+    ],
+    [
+      "p",
+      "Google says it is critical to use Smart Bidding with broad match. Smart Bidding is the automatic bidding that adjusts bids for each search. Without it, and without good tracking, broad match can burn a small budget."
+    ],
+    [
+      "h2",
+      "Phrase match: the middle option"
+    ],
+    [
+      "p",
+      "You write phrase match keywords inside quotation marks, like \"ac repair\". Google says ads may show on searches that include the meaning of your keyword. Searches can be more specific versions of it, such as \"ac repair in Lahore\"."
+    ],
+    [
+      "p",
+      "It reaches more searches than exact match and fewer than broad match. Many small advertisers find it a sensible starting point."
+    ],
+    [
+      "h2",
+      "Exact match: the most control"
+    ],
+    [
+      "p",
+      "You write exact match keywords inside square brackets, like [ac repair]. Google says ads may show on searches that have the same meaning or the same intent as the keyword."
+    ],
+    [
+      "p",
+      "It gives you the most control over who sees your ad, but it reaches the fewest searches. Exact match does not mean the words must be identical. Close variations with the same meaning can still trigger the ad."
+    ],
+    [
+      "h2",
+      "The three side by side"
+    ],
+    [
+      "ul",
+      [
+        "Broad: ac repair. Most reach, least control. Needs good tracking and Smart Bidding.",
+        "Phrase: \"ac repair\". More reach than exact, more control than broad.",
+        "Exact: [ac repair]. Least reach, most control."
+      ]
+    ],
+    [
+      "h2",
+      "How a small business can choose"
+    ],
+    [
+      "ol",
+      [
+        "Start with phrase and exact match on the services that make you money.",
+        "Group similar keywords together and write ads that use the same words.",
+        "Set up conversion tracking so Google and you can see which searches bring calls, forms and WhatsApp clicks.",
+        "Read the search terms report every week. It shows the real searches that triggered your ads.",
+        "Add [negative keywords](/blog/negative-keywords-in-google-ads-simple-guide/) for searches that are wrong for you, such as \"course\", \"jobs\" or \"free\".",
+        "Try broad match on one campaign only after tracking works, and compare the cost per enquiry."
+      ]
+    ],
+    [
+      "p",
+      "Our guide to [conversion tracking](/blog/conversion-tracking-google-ads-meta-ads/) shows how to set up step 3."
+    ],
+    [
+      "h2",
+      "Common mistakes"
+    ],
+    [
+      "ul",
+      [
+        "Leaving every keyword on broad match and never checking the search terms report.",
+        "Using broad match without conversion tracking or Smart Bidding.",
+        "Adding a long list of exact match keywords and then wondering why impressions are low.",
+        "Copying a competitor's keyword list without checking what your customers actually type.",
+        "Forgetting that match types and your [Quality Score](/blog/google-ads-quality-score-simple-guide/) both depend on how well your ads and page fit the search."
+      ]
+    ],
+    [
+      "p",
+      "If you want a second opinion on how your account is set up, our [Google Ads audit](/services/google-ads-audit/) reviews match types, search terms and tracking in plain language."
+    ],
+    [
+      "src",
+      [
+        [
+          "About keyword matching options (Google Ads Help)",
+          "https://support.google.com/google-ads/answer/7478529"
+        ]
+      ]
+    ]
+  ],
+  "faq": [
+    [
+      "Which match type is best for a small business?",
+      "There is no single best one. Phrase and exact match give more control, so they suit small budgets. Broad match can work when tracking is in place and Smart Bidding is used, but watch the search terms report closely."
+    ],
+    [
+      "How do I write phrase and exact match keywords?",
+      "Put phrase match keywords in quotation marks, like \"ac repair\". Put exact match keywords in square brackets, like [ac repair]. Broad match has no symbols."
+    ],
+    [
+      "Does exact match only show my ad for the identical words?",
+      "No. Google says exact match can show ads on searches that have the same meaning or intent as the keyword, so close variations can trigger the ad."
+    ],
+    [
+      "Where can I see which searches triggered my ads?",
+      "Open the search terms report in your Google Ads account. It lists the real searches that led to impressions and clicks, which helps you find new keywords and negative keywords."
+    ],
+    [
+      "Can I use more than one match type for the same keyword?",
+      "Yes, but keep it simple. Many small accounts start with phrase and exact versions of their main services and review results before adding more."
+    ]
+  ],
+  "related": [
+    "negative-keywords-in-google-ads-simple-guide",
+    "google-ads-quality-score-simple-guide",
+    "google-ads-account-audit-checklist"
+  ],
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "draft": false,
+  "seo": "Google Ads Match Types Explained: Broad, Phrase, Exact",
+  "image": "1616499370260-485b3e5ed653",
+  "imageAlt": "Person using a laptop in a cafe to search on Google"
+}

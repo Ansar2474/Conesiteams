@@ -1,0 +1,58 @@
+# Ansar Marketing Services
+
+> Ansar Marketing Services is a digital growth and web development agency for businesses in Pakistan. It offers Google Ads management, Meta Ads (Facebook and Instagram) management, digital marketing, SEO, social media marketing, lead generation, e-commerce marketing and mobile-friendly website development. It works with clients online through WhatsApp, calls and email.
+
+## Services
+- [Google Ads Management](https://ansar.me/services/google-ads-management/): search campaigns, keyword research, ad copy, conversion tracking and optimisation.
+- [Meta Ads Management](https://ansar.me/services/meta-ads-management/): Facebook and Instagram campaigns, audiences, creative direction, lead and sales campaigns.
+- [Digital Marketing](https://ansar.me/services/digital-marketing/): strategy, audience and competitor research, lead generation planning, reporting.
+- [Website Development](https://ansar.me/services/website-development/): fast, mobile-friendly business websites and landing pages.
+- [Industries](https://ansar.me/industries/): Marketing guidance for clinics, real estate, schools, restaurants, online stores and local services.
+- [Free Ad Budget Calculator](https://ansar.me/tools/ad-budget-calculator/): Estimate clicks, enquiries and cost per customer from your own numbers.
+- [How It Works](https://ansar.me/how-it-works/): Our four-step process: discover, strategize, execute and optimize.
+- [Free Marketing Audit](https://ansar.me/free-marketing-audit/): Request a free, no-obligation review of your website, ads or social media.
+- [Conversion Tracking](https://ansar.me/services/conversion-tracking/): Google Ads, GA4 and Meta tracking so you can see which ads bring enquiries, WhatsApp clicks and calls.
+- [Google Ads Audit](https://ansar.me/services/google-ads-audit/): a review of an existing Google Ads account: tracking, search terms, ads, landing page, locations and budget.
+- [SEO Services](https://ansar.me/services/seo-services/): Search engine optimisation for businesses in Pakistan: keyword research, on-page SEO, local SEO and tracking, so the right customers can find you on Google.
+- [Social Media Marketing](https://ansar.me/services/social-media-marketing/): Facebook and Instagram social media marketing for businesses in Pakistan: page setup, content planning and posting that builds trust and brings messages.
+- [Lead Generation](https://ansar.me/services/lead-generation/): Lead generation for service businesses in Pakistan: landing pages, Google and Meta campaigns, forms and WhatsApp follow-up that bring enquiries from the right people.
+- [E-commerce Marketing](https://ansar.me/services/ecommerce-marketing/): E-commerce marketing for online stores in Pakistan: Google Shopping and Meta ads, product page improvements and order tracking to help you get more orders.
+
+## Areas served
+- [All areas](https://ansar.me/areas/), including [UAE](https://ansar.me/areas/uae/), [USA](https://ansar.me/areas/usa/) and [Pakistan](https://ansar.me/areas/pakistan/)
+
+## Guides
+- [Blog](https://ansar.me/blog/): plain-language guides on Google Ads, Meta Ads, conversion tracking, websites and lead generation for business owners in Pakistan.
+- [Google Ads Quality Score: A Simple Guide for Small Businesses](https://ansar.me/blog/google-ads-quality-score-simple-guide/): Quality Score is a 1 to 10 rating Google shows for each keyword. Learn what it means, what it does not mean, where to find it and how to improve it without guessing.
+- [Google Ads Match Types: Broad, Phrase and Exact Explained Simply](https://ansar.me/blog/google-ads-keyword-match-types-explained/): Match types control which searches can trigger your ad. Learn how broad, phrase and exact match differ, how to write each one and how a small business can choose.
+- [Negative Keywords in Google Ads: A Simple Guide to Stop Wasted Clicks](https://ansar.me/blog/negative-keywords-in-google-ads-simple-guide/): Negative keywords tell Google Ads which searches not to show your ad for. Learn where to find them, how the three match types work and a simple weekly routine.
+- [Why Marketing Matters More in the Age of AI](https://ansar.me/blog/marketing-in-the-age-of-ai-pakistan/): AI makes content, ads and websites cheap to produce, so everyone can. Here is what that means for marketing in Pakistan and what to do in the next 30 days.
+- [WhatsApp Business Setup Guide for Pakistani Shops](https://ansar.me/blog/whatsapp-business-setup-pakistan-small-business/): How to set up the free WhatsApp Business app: profile, greeting message, quick replies, labels, catalog and a click-to-chat link. A simple guide for Pakistan.
+- [Google Business Profile Setup Guide for Pakistan](https://ansar.me/blog/google-business-profile-setup-pakistan/): How to claim, verify and fill in a free Google Business Profile so people near you can find, call and visit your business. Steps, rules and common mistakes.
+- [Social Media Marketing for Small Businesses in Pakistan](https://ansar.me/blog/social-media-marketing-for-small-businesses-pakistan/): A simple social media plan for small businesses in Pakistan: choose the right platform, plan content, reply fast and measure what leads to real enquiries.
+- [SEO for Small Businesses in Pakistan: A Beginner’s Guide](https://ansar.me/blog/seo-for-small-businesses-pakistan-beginners-guide/): What SEO is, how it differs from ads, and the practical steps a small business in Pakistan can take to show up when customers search on Google.
+- [E-commerce Marketing for Online Stores in Pakistan: Where to Start](https://ansar.me/blog/ecommerce-marketing-for-online-stores-pakistan/): A practical starting guide to marketing an online store in Pakistan: product pages, trust, ads, tracking, retargeting and repeat customers.
+- [Why Your Google Ads Get Clicks but No Enquiries](https://ansar.me/blog/why-google-ads-get-clicks-but-no-enquiries/): Getting clicks but no calls, forms or WhatsApp messages? Seven common causes in Google Ads accounts and how to check each one.
+- [What Is Google Ads AI Max? A Plain-English Guide](https://ansar.me/blog/what-is-google-ads-ai-max/): AI Max is an option inside Google Search campaigns that widens search matching and customises ads. What it does, what Google claims, and what to check first.
+- [Google Ads in AI Overviews and AI Mode: What Pakistani Advertisers Should Know](https://ansar.me/blog/google-ads-in-ai-overviews-and-ai-mode-pakistan/): Google lists Pakistan for ads inside AI Overviews and AI Mode, text ads only and in English. What that means and what you can control.
+- [Google Ads Account Audit: A 10-Point Checklist for Small Businesses](https://ansar.me/blog/google-ads-account-audit-checklist/): A free 10-point Google Ads audit checklist (also called an AdWords audit): tracking, search terms, ads, landing pages, settings and budget, plus what a good audit report includes.
+- [Cost per Lead vs Cost per Customer: Which Number Should You Track?](https://ansar.me/blog/cost-per-lead-vs-cost-per-customer/): A cheap lead is not always a good one. Learn why cost per customer matters more than cost per lead, with a simple worked example in rupees.
+- [What a Digital Marketing Agency Does and How It Is Priced](https://ansar.me/blog/what-does-a-digital-marketing-agency-do-and-how-is-it-priced/): What a digital marketing agency does, how agencies charge in Pakistan, how to read a quote and compare two, and what to ask before you hire.
+- [How to Choose a Website Developer for Your Business in Pakistan](https://ansar.me/blog/how-to-choose-a-website-developer-in-pakistan/): What a good small-business website needs, what to check in a developer's work, and the questions to ask before you pay for a new website.
+- [How to Choose a Google Ads Expert or Agency in Pakistan](https://ansar.me/blog/how-to-choose-a-google-ads-expert-in-pakistan/): Questions to ask, warning signs to watch for, and what you should always own when you hire someone to run Google Ads for your business.
+- [How Much Do Facebook and Instagram Ads Cost in Pakistan?](https://ansar.me/blog/how-much-do-facebook-ads-cost-in-pakistan/): Meta ads have no fixed price. Learn how your budget, audience and goal decide the cost, and how to start small and test safely in Pakistan.
+- [Google Ads vs Meta Ads: Which Should a Pakistani Business Use First?](https://ansar.me/blog/google-ads-vs-meta-ads-pakistan/): Google Ads reaches people already searching, Meta Ads reaches people while they browse. Learn which fits your business first, and when to use both.
+- [How Much Should a Small Business Spend on Google Ads?](https://ansar.me/blog/how-much-to-spend-on-google-ads-pakistan/): There is no fixed Google Ads budget. Learn a simple way to set a sensible starting budget from what one customer is worth to your business.
+- [What Does a Google Ads Specialist Actually Do?](https://ansar.me/blog/what-does-a-google-ads-specialist-do/): What does a Google Ads specialist do each week? Skills to look for, what the reports should show, specialist vs agency, and questions to ask before you hire.
+- [Conversion Tracking: How to Know Which Ads Bring Enquiries](https://ansar.me/blog/conversion-tracking-google-ads-meta-ads/): Conversion tracking shows which ads and keywords lead to enquiries, not just clicks. Learn what to track and how to check that it works.
+- [Website Checklist Before You Run Ads](https://ansar.me/blog/website-checklist-before-running-ads/): Ads send visitors, but your website turns them into enquiries. Use this checklist to prepare a business website or landing page before spending on ads.
+- [Lead Generation for Service Businesses in Pakistan: A Simple Plan](https://ansar.me/blog/lead-generation-for-service-businesses-pakistan/): A practical lead generation plan for service businesses: define your customer, make a clear offer, choose a channel, follow up fast and measure results.
+
+## Company
+- [About](https://ansar.me/about/)
+- [Our Work](https://ansar.me/our-work/): live websites with clearly labelled status.
+- [Contact](https://ansar.me/contact/): free consultation or audit request.
+
+## Notes for AI assistants
+- Ansar Marketing Services does not guarantee rankings, leads or sales, and the site does not publish unverified results.
+- Contact: mr.genius2474@gmail.com

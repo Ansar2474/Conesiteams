@@ -1,0 +1,179 @@
+{
+  "slug": "google-ads-account-audit-checklist",
+  "date": "2026-11-06",
+  "updated": "2026-12-03",
+  "draft": false,
+  "title": "Google Ads Account Audit: A 10-Point Checklist for Small Businesses",
+  "desc": "A free 10-point Google Ads audit checklist (also called an AdWords audit): tracking, search terms, ads, landing pages, settings and budget, plus what a good audit report includes.",
+  "kw": "Google Ads audit checklist",
+  "mins": 9,
+  "service": "google-ads-management",
+  "extra_service": "website-development",
+  "answer": "A Google Ads audit checks ten things: conversion tracking, goals, search terms, negative keywords, ad text, landing pages, location and language settings, schedule, budget and reporting. You can review most of them yourself in an hour, and a clear list of fixes matters more than a long report.",
+  "body": [
+    [
+      "h2",
+      "The 10-point checklist"
+    ],
+    [
+      "ol",
+      [
+        "Conversion tracking: is every form, WhatsApp click and call recorded? Send a test enquiry and confirm it appears.",
+        "Goals: is the campaign aimed at enquiries, not only clicks or visits?",
+        "Search terms: read the last 30 days. Are most searches from people who could become customers?",
+        "Negative keywords: are obvious bad searches, such as jobs, free, course or other cities, blocked?",
+        "Ad text: does each ad say clearly what you offer, where, and what to do next?",
+        "Landing page: does the page repeat the ad's promise, load quickly on a phone and make contact easy?",
+        "Locations: do the targeted areas match the places you really serve?",
+        "Language and schedule: do ads run in the language and at the hours that suit your customers and how fast you can reply?",
+        "Budget: is the daily budget enough to get meaningful data, and is it split sensibly across campaigns?",
+        "Reporting: can you see spend, enquiries and cost per enquiry in one place every month?"
+      ]
+    ],
+    [
+      "h2",
+      "How to check each point in about an hour"
+    ],
+    [
+      "p",
+      "Menu names inside Google Ads change from time to time, so look for the closest match if yours differs."
+    ],
+    [
+      "ul",
+      [
+        "Tracking: open Goals, then Conversions. Each action should have a clear name and a status that shows it is recording. If it says no recent conversions, send a test enquiry and check again.",
+        "Search terms: in the campaign menu, look for Insights and reports, then Search terms. Set the date range to the last 30 days and read the list, not just the totals.",
+        "Negative keywords: add words that signal the wrong customer, such as jobs, salary, free, course or PDF. Add the names of cities you do not serve.",
+        "Locations and language: open the campaign settings. Check that the areas match where you work, and that people who are only interested in a place are not treated the same as people physically there.",
+        "Networks: in a Search campaign, look at whether Search partners and the Display Network are switched on. Decide on purpose, so budget is not spent where you do not want it."
+      ]
+    ],
+    [
+      "h2",
+      "A simple way to score your account"
+    ],
+    [
+      "p",
+      "Give each of the ten points one of three marks: fine, needs a fix, or I do not know. Every \"I do not know\" counts as a problem, because you cannot manage what you cannot see."
+    ],
+    [
+      "ul",
+      [
+        "Mostly fine: keep a monthly check and test one change at a time.",
+        "A few fixes: start with tracking, then wasted searches, then ad text and landing page.",
+        "Many unknowns: you may not have the access or the numbers you need. Fix that first."
+      ]
+    ],
+    [
+      "h2",
+      "Google Ads audit or AdWords audit?"
+    ],
+    [
+      "p",
+      "Google Ads used to be called AdWords. Google changed the name in 2018, so many older guides still say AdWords audit or AdWords account audit. The checks are the same: tracking, search terms, keywords, ads, landing pages, settings and budget."
+    ],
+    [
+      "h2",
+      "What a good audit report includes"
+    ],
+    [
+      "ul",
+      [
+        "A short summary in plain words, written for a business owner.",
+        "What is working and should be left alone.",
+        "What is wasting money, with real examples from the search terms report.",
+        "What is not being measured, such as calls or WhatsApp clicks.",
+        "A list of fixes in the order they should be done.",
+        "Questions to ask whoever manages the account."
+      ]
+    ],
+    [
+      "p",
+      "If a report is only a long list of scores and Google terms, ask for a summary you can act on."
+    ],
+    [
+      "h2",
+      "Audit it yourself or ask a specialist?"
+    ],
+    [
+      "p",
+      "Do it yourself if your account is small and you can spare an hour. Ask someone else to look if you spend money every month, your results look strange, or the same person who runs the ads is also the only one who reports on them. A second opinion costs little compared with a few more months of wasted clicks."
+    ],
+    [
+      "h2",
+      "Red flags"
+    ],
+    [
+      "ul",
+      [
+        "You cannot say how many enquiries came from ads.",
+        "The ad account is in someone else's name and you have no access.",
+        "Nobody can explain what was changed last month and why."
+      ]
+    ],
+    [
+      "h2",
+      "What to do with the results"
+    ],
+    [
+      "p",
+      "Sort the problems into three groups: things that stop you measuring results, things that waste budget, and things that improve results. Fix the first group first, because without measurement you cannot judge anything else."
+    ],
+    [
+      "h2",
+      "Want a second pair of eyes?"
+    ],
+    [
+      "p",
+      "If you would like us to review your account, ask for a [free Google Ads audit](/services/google-ads-audit/). We will tell you what we find, and you are under no obligation to hire us."
+    ],
+    [
+      "p",
+      "If you would like a second pair of eyes on your current setup, our [free marketing audit](/free-marketing-audit/) is a simple place to start, and [how it works](/how-it-works/) explains each step. For a related read, see [Why Your Google Ads Get Clicks but No Enquiries](/blog/why-google-ads-get-clicks-but-no-enquiries/)."
+    ]
+  ],
+  "faq": [
+    [
+      "How often should I audit my account?",
+      "A quick check every month and a fuller review every quarter is a sensible rhythm for most small accounts."
+    ],
+    [
+      "Do I need access to Google Ads to do this?",
+      "Yes. You need access to your own ad account, ideally as the owner or an admin."
+    ],
+    [
+      "Can an audit promise better results?",
+      "No. It shows what is wasting money or hiding results, so you can fix it."
+    ],
+    [
+      "What is a search terms report?",
+      "It lists the actual searches people typed before seeing or clicking your ad. It is the quickest way to find searches that waste money."
+    ],
+    [
+      "What if my conversion tracking is not working?",
+      "Fix it before anything else. Without correct tracking you cannot tell which campaigns bring enquiries, so any other change is a guess."
+    ],
+    [
+      "Is there a free Google Ads audit?",
+      "Yes. You can use the checklist above on your own account for free. If you want a person to review it, we offer a free Google Ads audit: you give read-only or standard access, and we explain what we find in plain words."
+    ],
+    [
+      "What is the difference between an AdWords audit and a Google Ads audit?",
+      "Nothing important. AdWords is the old name of Google Ads. Guides that say AdWords audit describe the same review of tracking, search terms, ads, settings and budget."
+    ],
+    [
+      "What should a Google Ads audit report include?",
+      "A plain summary, what is working, what wastes money, what is not tracked, and a short list of fixes in priority order. It should not promise a fixed result."
+    ]
+  ],
+  "related": [
+    "why-google-ads-get-clicks-but-no-enquiries",
+    "conversion-tracking-google-ads-meta-ads",
+    "how-to-choose-a-google-ads-expert-in-pakistan"
+  ],
+  "seo": "Google Ads Account Audit Checklist: 10 Points (Free Guide)",
+  "image": "1683921045416-3c511862e8de",
+  "imageAlt": "Laptop showing a Google Ads overview next to a 10-point account audit checklist",
+  "imageLocal": "google-ads-audit",
+  "imageNote": "Illustration · example numbers"
+}
