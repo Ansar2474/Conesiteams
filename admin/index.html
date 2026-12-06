@@ -71,7 +71,7 @@ em{padding:.04em .09em .26em .05em;margin:0 -.04em;-webkit-box-decoration-break:
 <div id="app"></div>
 <script>
 "use strict";
-var REPO = 'Ansar2474/ansar-marketing', BRANCH = 'main', API = 'https://api.github.com';
+var REPO = 'Ansar2474/Conesiteams', BRANCH = 'main', API = 'https://api.github.com';
 var SERVICES = [['', 'None'], ['google-ads-management', 'Google Ads Management'], ['meta-ads-management', 'Meta Ads Management'], ['digital-marketing', 'Digital Marketing'], ['website-development', 'Website Development']];
 var LINKS = [
   ['Google Search Console', 'https://search.google.com/search-console'],
@@ -165,7 +165,7 @@ function go() {
 function loginHtml() {
   return '<div class="login"><div class="card"><h1>Ansar admin</h1><p class="muted">Manage your blog posts and portfolio projects. Only you can use this page: it needs a private key from your GitHub account.</p>'
     + (S.msg ? msgHtml() : '')
-    + '<ol class="steps small"><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: new fine-grained token</a> (log in if asked).</li><li>Name: <code>Ansar admin</code>. Expiration: 90 days (you can renew later).</li><li>Repository access: choose <b>Only select repositories</b>, then <code>ansar-marketing</code>.</li><li>Permissions, then Repository permissions: set <b>Contents</b> to <b>Read and write</b>, and <b>Actions</b> to <b>Read and write</b>.</li><li>Click <b>Generate token</b>, copy it, and paste it below.</li></ol>'
+    + '<ol class="steps small"><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: new fine-grained token</a> (log in if asked).</li><li>Name: <code>Ansar admin</code>. Expiration: 90 days (you can renew later).</li><li>Repository access: choose <b>Only select repositories</b>, then <code>Conesiteams</code>.</li><li>Permissions, then Repository permissions: set <b>Contents</b> to <b>Read and write</b>, and <b>Actions</b> to <b>Read and write</b>.</li><li>Click <b>Generate token</b>, copy it, and paste it below.</li></ol>'
     + '<label for="tok">Your GitHub token</label><input id="tok" type="password" autocomplete="off" placeholder="github_pat_..."><p class="small muted">It is saved only in this browser. Use "Log out" on shared computers.</p><p><button class="btn" id="go">Log in</button></p></div></div>';
 }
 function bindLogin() {
